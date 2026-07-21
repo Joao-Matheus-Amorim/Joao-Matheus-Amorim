@@ -2,22 +2,12 @@
 
 # João Matheus Amorim
 
-### Full-Stack Software Engineer · SaaS · AI Agents · Operational Systems
+### I build reliable SaaS, AI agents and operational systems for real-world workflows.
 
-I design and build software for real workflows: multi-tenant platforms, CRM, financial systems,
-lead engines, WhatsApp integrations, durable background operations and governed AI products.
+Full-stack software engineer focused on multi-tenant platforms, durable operations,
+business automation and governed AI products.
 
-<p>
-  <a href="https://www.linkedin.com/in/jo%C3%A3o-matheus-70b61196/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:joaomatheus.lab@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/Joao-Matheus-Amorim?tab=repositories">
-    <img src="https://img.shields.io/badge/GitHub-Repositories-181717?style=flat-square&logo=github&logoColor=white" alt="Repositories" />
-  </a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/jo%C3%A3o-matheus-70b61196/) · [Email](mailto:joaomatheus.lab@gmail.com) · [Repositories](https://github.com/Joao-Matheus-Amorim?tab=repositories)
 
 `Magé, Rio de Janeiro, Brazil` · `Product engineering` · `Architecture` · `Automation`
 
@@ -27,63 +17,50 @@ lead engines, WhatsApp integrations, durable background operations and governed 
 
 ## Start here
 
-<table>
-<tr>
-<td width="33%" valign="top">
+### [Expansão de Domínio](case-studies/expansao-de-dominio.md)
 
-### [Engineering depth](case-studies/expansao-de-dominio.md)
+`ENGINEERING DEPTH`
 
-**Expansão de Domínio**
+Governed mastery platform with durable jobs, leases, outbox, idempotency,
+tenant-scoped operations and human review.
 
-Governed mastery platform with durable jobs, leases, outbox, idempotency, tenant-scoped operations, human review and a documented gate of 993 Pytest tests.
+**Evidence:** a documented quality gate with 993 Pytest tests, 77 web unit tests,
+static analysis, build validation and smoke checks.
 
-[Read the case study →](case-studies/expansao-de-dominio.md)
+[Read the engineering case study →](case-studies/expansao-de-dominio.md)
 
-</td>
-<td width="33%" valign="top">
+### [SnapQuest](https://github.com/Joao-Matheus-Amorim/SnapQuest)
 
-### [Public product](https://github.com/Joao-Matheus-Amorim/SnapQuest)
+`PUBLIC PRODUCT`
 
-**SnapQuest**
-
-Mobile-first card game where real photos become fighters. React Native, Expo, Supabase, private storage, RLS, local-first synchronization and an isolated battle engine.
+Mobile-first card game where real photos become fighters. Built with React Native,
+Expo and Supabase, with private storage, RLS, local-first synchronization and an
+isolated battle engine.
 
 [Explore the repository →](https://github.com/Joao-Matheus-Amorim/SnapQuest)
 
-</td>
-<td width="33%" valign="top">
+### [Valentim](https://github.com/Joao-Matheus-Amorim/valentim)
 
-### [Commercial workflow](https://github.com/Joao-Matheus-Amorim/valentim)
+`COMMERCIAL WORKFLOW`
 
-**Valentim**
-
-WhatsApp-first CRM for accounting offices with multi-tenancy, asynchronous document processing, Cloudflare R2, OCR and swappable AI providers.
+WhatsApp-first CRM for accounting offices with multi-tenancy, asynchronous document
+processing, Cloudflare R2, OCR and swappable AI providers.
 
 [Explore the repository →](https://github.com/Joao-Matheus-Amorim/valentim)
 
-</td>
-</tr>
-</table>
-
-> **Engineering principle:** implemented, tested, operational and commercially validated are different states. I document those boundaries instead of presenting prototypes as finished products.
+> **Engineering principle:** implemented, tested, operational and commercially validated
+> are different states. I document those boundaries instead of presenting prototypes as
+> finished products.
 
 ## What I build
 
-<table>
-<tr>
-<td width="33%" valign="top">
-
 ### SaaS platforms
 
-- Multi-tenant architecture
-- Organization isolation
+- Multi-tenant architecture and organization isolation
 - PostgreSQL RLS
 - RBAC and scoped permissions
 - Transactional onboarding
 - Audit trails
-
-</td>
-<td width="33%" valign="top">
 
 ### Reliable operations
 
@@ -91,11 +68,7 @@ WhatsApp-first CRM for accounting offices with multi-tenancy, asynchronous docum
 - Retries and backoff
 - Leases and idempotency
 - Transactional outbox
-- Dead-letter handling
-- Recovery workflows
-
-</td>
-<td width="33%" valign="top">
+- Dead-letter handling and recovery workflows
 
 ### Applied AI
 
@@ -103,60 +76,20 @@ WhatsApp-first CRM for accounting offices with multi-tenancy, asynchronous docum
 - Persistent memory
 - Local and cloud models
 - Voice and vision
-- Human confirmation
-- Governed write actions
-
-</td>
-</tr>
-</table>
+- Human confirmation before sensitive actions
+- Governed and auditable write operations
 
 ## Public engineering case studies
 
-The source repositories below remain private. These public documents expose architecture, decisions, quality evidence and project boundaries without publishing source code, credentials or business data.
+Some source repositories remain private. These documents expose architecture,
+decisions, quality evidence and project boundaries without publishing source code,
+credentials or business data.
 
-| Case study | What it proves |
-|---|---|
-| [Expansão de Domínio](case-studies/expansao-de-dominio.md) | Governed AI, domain architecture, durable operations, idempotent commands and high-coverage verification |
-| [FamilyFinance](case-studies/familyfinance.md) | Multi-tenant SaaS, organization-aware RLS, granular permissions and transactional onboarding |
-| [ImobOps](case-studies/imobops.md) | Complex operational workflows, data scopes, WhatsApp adapters and user-scoped AI tools |
+- **[Expansão de Domínio](case-studies/expansao-de-dominio.md):** governed AI, domain architecture, durable operations, idempotent commands and high-coverage verification
+- **[FamilyFinance](case-studies/familyfinance.md):** multi-tenant SaaS, organization-aware RLS, granular permissions and transactional onboarding
+- **[ImobOps](case-studies/imobops.md):** complex operational workflows, data scopes, WhatsApp adapters and user-scoped AI tools
 
-## Selected public projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### [SnapQuest](https://github.com/Joao-Matheus-Amorim/SnapQuest)
-
-Mobile-first card game where real photos become fighters and effect cards.
-
-`React Native` `Expo Router` `TypeScript` `Supabase` `RLS`
-
-- Battle engine isolated from UI and persistence
-- Supabase Auth and private image storage
-- Local-first inventory with authenticated cloud synchronization
-- Optional Gemini transformation with deterministic fallback
-- Core tests and real RLS validation
-
-</td>
-<td width="50%" valign="top">
-
-### [Valentim](https://github.com/Joao-Matheus-Amorim/valentim)
-
-WhatsApp-first CRM for accounting offices and document workflows.
-
-`Fastify` `React` `Prisma` `PostgreSQL` `BullMQ` `R2`
-
-- Multi-tenancy enforced through `officeId`
-- ADMIN, STAFF and CLIENT authorization
-- Asynchronous media-processing pipeline
-- Cloudflare R2 document storage
-- Mock, local OCR/PDF and Gemini providers
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+## More public projects
 
 ### [Pepê AI](https://github.com/Joao-Matheus-Amorim/pepe-ai)
 
@@ -170,9 +103,6 @@ Personal AI agent with tools, persistent sessions and long-term memory.
 - API-key-protected REST interface
 - Automated tests and provider abstractions
 
-</td>
-<td width="50%" valign="top">
-
 ### [Pepê Desktop](https://github.com/Joao-Matheus-Amorim/pepe-desktop)
 
 Native desktop client for the Pepê AI backend.
@@ -183,11 +113,6 @@ Native desktop client for the Pepê AI backend.
 - Typed integration with the FastAPI agent backend
 - Interface for AI tools, sessions and commands
 - Lightweight native packaging through Tauri
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 
 ### [DL Operational System](https://github.com/Joao-Matheus-Amorim/dl-operational-system)
 
@@ -201,9 +126,6 @@ Internal operating system for lead-generation teams.
 - Server-side Trello integration boundary
 - ADRs, roadmap and technical-debt register
 
-</td>
-<td width="50%" valign="top">
-
 ### [Health-plan lead platform](https://github.com/Joao-Matheus-Amorim/blog-plano-saude)
 
 Commercial website and lead-conversion platform for a health-plan consultant.
@@ -216,17 +138,14 @@ Commercial website and lead-conversion platform for a health-plan consultant.
 - Analytics and conversion-oriented calls to action
 - Automated commercial-flow tests
 
-</td>
-</tr>
-</table>
-
 ## Additional private work
 
 <details>
 <summary><strong>HS Beauty · Production booking system</strong></summary>
 <br/>
 
-A booking and management platform built for a beauty studio in Piabetá, Magé, Rio de Janeiro.
+A booking and management platform built for a beauty studio in Piabetá, Magé,
+Rio de Janeiro.
 
 - Public scheduling and dynamic availability
 - Protected administration for appointments and services
@@ -254,15 +173,13 @@ A local lead-intelligence engine for small-business health-plan prospecting.
 
 ## Engineering evidence
 
-| Capability | Evidence across the portfolio |
-|---|---|
-| Multi-tenancy | Organization and office isolation, tenant-scoped routes, RLS and scoped permissions |
-| Authorization | RBAC, explicit permission overrides, action permissions and protected administration |
-| Durable workflows | Queue workers, retries, leases, idempotency, outbox and dead-letter paths |
-| AI governance | Tool allowlists, user-scoped access, confirmation before writes and audit records |
-| Testing | Pytest, Vitest, Playwright, RLS integration tests, accessibility and static checks |
-| Real operations | CRM, scheduling, finance, lead management and document processing |
-| Delivery discipline | Migrations, CI gates, runbooks, ADRs, risk tracking and recovery documentation |
+- **Multi-tenancy:** organization and office isolation, tenant-scoped routes, RLS and scoped permissions
+- **Authorization:** RBAC, explicit permission overrides, action permissions and protected administration
+- **Durable workflows:** queue workers, retries, leases, idempotency, outbox and dead-letter paths
+- **AI governance:** tool allowlists, user-scoped access, confirmation before writes and audit records
+- **Testing:** Pytest, Vitest, Playwright, RLS integration tests, accessibility and static checks
+- **Real operations:** CRM, scheduling, finance, lead management and document processing
+- **Delivery discipline:** migrations, CI gates, runbooks, ADRs, risk tracking and recovery documentation
 
 ## Technology stack
 
@@ -300,23 +217,17 @@ A local lead-intelligence engine for small-business health-plan prospecting.
 
 ## How I approach a system
 
-```text
-Understand the real workflow
-        ↓
-Define contracts, invariants and security boundaries
-        ↓
-Deliver one complete vertical slice
-        ↓
-Validate behavior with tests and operational evidence
-        ↓
-Document decisions, limitations, risks and recovery paths
-        ↓
-Iterate without hiding technical debt
-```
+1. **Understand** the real workflow.
+2. **Define** contracts, invariants and security boundaries.
+3. **Deliver** one complete vertical slice.
+4. **Validate** behavior with tests and operational evidence.
+5. **Document** decisions, limitations, risks and recovery paths.
+6. **Iterate** without hiding technical debt.
 
 ## Current focus
 
-Building reliable AI-native products whose permissions, evidence, background operations and failure paths are designed as carefully as their interfaces.
+Building reliable AI-native products whose permissions, evidence, background operations
+and failure paths are designed as carefully as their interfaces.
 
 <div align="center">
 
