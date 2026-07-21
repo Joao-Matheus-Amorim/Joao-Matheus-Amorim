@@ -2,16 +2,17 @@
 
 # João Matheus Amorim
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&pause=1100&color=58A6FF&center=true&vCenter=true&width=780&lines=Full-Stack+Software+Engineer;SaaS+%C2%B7+AI+Agents+%C2%B7+Automation;Multi-tenant+systems+with+RLS%2C+RBAC+and+audit;React+%C2%B7+Next.js+%C2%B7+Python+%C2%B7+FastAPI" alt="Full-stack software engineer focused on SaaS, AI and automation" />
+### Full-Stack Software Engineer · SaaS · AI Agents · Operational Systems
 
-<p>
-  I build reliable software for real workflows: operational platforms, CRM, financial systems,<br/>
-  lead engines, WhatsApp integrations and governed AI products.
-</p>
+I design and build software for real workflows: multi-tenant platforms, CRM, financial systems,
+lead engines, WhatsApp integrations, background operations and governed AI products.
 
 <p>
   <a href="https://www.linkedin.com/in/jo%C3%A3o-matheus-70b61196/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:joaomatheus.lab@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/Joao-Matheus-Amorim?tab=repositories">
     <img src="https://img.shields.io/badge/GitHub-Repositories-181717?style=flat-square&logo=github&logoColor=white" alt="Repositories" />
@@ -19,24 +20,74 @@
   <img src="https://komarev.com/ghpvc/?username=Joao-Matheus-Amorim&style=flat-square&color=238636&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
+`Magé, Rio de Janeiro, Brazil` · `Product engineering` · `Architecture` · `Automation`
+
 </div>
 
 ---
 
-## About me
+## Engineering profile
 
-I turn real business workflows into maintainable software. My work spans product discovery, architecture, frontend, backend, data modeling, security boundaries, integrations, testing and delivery.
+I turn business rules into maintainable software. My work covers product discovery, architecture, frontend, backend, data modeling, security boundaries, integrations, testing, deployment and operational documentation.
 
-- Building **multi-tenant SaaS** with organization isolation, RLS, RBAC and scoped permissions
-- Developing **full-stack products** with Next.js, React, React Native, TypeScript, Python and Node.js
-- Designing **durable operations** with queues, retries, leases, outbox, idempotency and audit trails
-- Creating **AI agents** with tools, memory, local or cloud models, voice and vision
-- Automating quality with **Pytest, Vitest, Playwright, RLS integration suites and CI gates**
-- Documenting architecture through ADRs, roadmaps, risk registers, technical-debt tracking and runbooks
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### SaaS platforms
+
+- Multi-tenant architecture
+- Organization isolation
+- RLS and RBAC
+- Scoped permissions
+- Billing boundaries
+- Audit trails
+
+</td>
+<td width="33%" valign="top">
+
+### Reliable operations
+
+- Queues and workers
+- Retries and backoff
+- Leases and idempotency
+- Transactional outbox
+- Dead-letter handling
+- Observability contracts
+
+</td>
+<td width="33%" valign="top">
+
+### Applied AI
+
+- Tool-calling agents
+- Persistent memory
+- Local and cloud models
+- Voice and vision
+- Human confirmation
+- Governed write actions
+
+</td>
+</tr>
+</table>
 
 > **Engineering principle:** implemented, tested, operational and commercially validated are different states. I document those boundaries instead of presenting prototypes as finished products.
 
-## Tech stack
+## Core capabilities
+
+| Area | What I implement |
+|---|---|
+| Product engineering | Discovery, domain modeling, vertical slices, delivery and iteration |
+| Frontend | Responsive web applications, mobile-first interfaces and native desktop clients |
+| Backend | REST APIs, domain services, authentication, authorization and asynchronous processing |
+| Data | PostgreSQL modeling, migrations, RLS policies, transactions, audit and vector search |
+| Integrations | WhatsApp, email, storage, Trello, AI providers and external business services |
+| Quality | Unit, integration, RLS, E2E, accessibility, static analysis and CI gates |
+| Documentation | ADRs, roadmaps, risk registers, technical-debt tracking and operational runbooks |
+
+---
+
+## Technology stack
 
 ### Languages
 
@@ -73,7 +124,7 @@ I turn real business workflows into maintainable software. My work spans product
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-Memory-7C3AED?style=flat-square)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-Vector_Memory-7C3AED?style=flat-square)
 ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
@@ -93,9 +144,9 @@ Mobile-first card game where real photos become fighters and effect cards.
 
 `React Native` `Expo Router` `TypeScript` `Supabase` `RLS`
 
-- Battle engine isolated from UI and persistence
-- Private image storage and authenticated synchronization
-- Local-first inventory with cloud sync
+- Reusable battle engine isolated from UI and persistence
+- Supabase Auth, PostgreSQL RLS and private image storage
+- Local-first inventory with authenticated cloud synchronization
 - Optional Gemini transformation with deterministic fallback
 - Core tests, static checks and real RLS validation
 
@@ -108,7 +159,7 @@ WhatsApp-first CRM for accounting offices and document workflows.
 
 `Fastify` `React` `Prisma` `PostgreSQL` `BullMQ` `R2`
 
-- Multi-tenancy through `officeId`
+- Multi-tenancy enforced through `officeId`
 - ADMIN, STAFF and CLIENT authorization
 - Asynchronous media-processing pipeline
 - Cloudflare R2 document storage
@@ -156,11 +207,11 @@ Internal operating system for lead-generation teams.
 
 `Next.js` `TypeScript` `Supabase` `PostgreSQL` `RLS`
 
-- Dashboard, clients, campaigns, boards and calendar
+- Dashboard, clients, campaigns, boards, calendar and files
 - Typed mock mode for credential-free demonstrations
-- Incremental real persistence with Supabase
+- Incremental persistence with Supabase Auth and RLS
 - Server-side Trello integration boundary
-- Architecture decisions and migration roadmap
+- ADRs, delivery roadmap and technical-debt register
 
 </td>
 <td width="50%" valign="top">
@@ -173,7 +224,7 @@ Commercial website and lead-conversion platform for a health-plan consultant.
 
 - Quote simulation and structured lead capture
 - SEO-oriented content and carrier pages
-- Admin and operational lead workflows
+- Administration and operational lead workflows
 - Analytics and conversion-oriented calls to action
 - Automated lead, administration and commercial-flow tests
 
@@ -208,12 +259,12 @@ A governed learning system that converts source material into traceable knowledg
 
 A shared, privacy-aware financial platform for couples and families.
 
+- Next.js, React, TypeScript, Tailwind and Supabase
 - Organization memberships, active-organization context and `orgSlug` routing
 - Organization-aware RLS with legacy owner-based fallbacks removed
 - Module, feature and action permissions enforced at runtime
 - Transactional onboarding RPCs, audit events and controlled payment boundaries
 - Unit, MSW integration, architecture guard, RLS and Playwright E2E suites
-- Automated Supabase and Vercel delivery after green CI
 
 </details>
 
@@ -223,7 +274,7 @@ A shared, privacy-aware financial platform for couples and families.
 
 A multi-tenant operating system for rentals, sales and condominium administration.
 
-- Role permissions, explicit overrides and `own`, `team`, `all` scopes
+- Role permissions, explicit overrides and `own`, `team`, `all` data scopes
 - Rental billing, installments, transfers, sales pipeline and commissions
 - Evolution API and Meta Cloud API WhatsApp adapters
 - Governed AI tools with user-scoped access, confirmation and append-only audit
@@ -261,15 +312,32 @@ A local lead-intelligence engine for small-business health-plan prospecting.
 
 ---
 
-## Engineering approach
+## Engineering evidence
+
+| Capability | Evidence across the portfolio |
+|---|---|
+| Multi-tenancy | Organization and office isolation, tenant-scoped routes, RLS and scoped permissions |
+| Authorization | RBAC, explicit permission overrides, action scopes and protected administration |
+| Durable workflows | Queue workers, retries, leases, idempotency, outbox and dead-letter paths |
+| AI governance | Tool allowlists, user-scoped access, confirmation before writes and audit records |
+| Testing | Pytest, Vitest, Playwright, RLS integration tests, accessibility and static checks |
+| Real operations | CRM, scheduling, financial workflows, lead management and document processing |
+| Delivery discipline | CI gates, migrations, runbooks, ADRs, risk tracking and deployment boundaries |
+
+## How I approach a system
 
 ```text
-Understand the workflow
-→ define contracts and security boundaries
-→ ship one vertical slice
-→ validate with tests and operational evidence
-→ document decisions, risks and limitations
-→ iterate without hiding technical debt
+Understand the real workflow
+        ↓
+Define contracts, invariants and security boundaries
+        ↓
+Deliver one complete vertical slice
+        ↓
+Validate behavior with tests and operational evidence
+        ↓
+Document decisions, limitations, risks and recovery paths
+        ↓
+Iterate without hiding technical debt
 ```
 
 ## Current focus
@@ -280,31 +348,23 @@ Building reliable AI-native products whose permissions, evidence, background ope
 
 ## GitHub activity
 
+The cards below are rendered by a hosted public API. They do not require workflows, scheduled jobs or GitHub Actions minutes from this profile repository.
+
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Joao-Matheus-Amorim&theme=github_dark&animation=load" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Joao-Matheus-Amorim&theme=github&animation=load" />
-    <img width="100%" alt="GitHub profile activity" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Joao-Matheus-Amorim&theme=github&animation=load" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Joao-Matheus-Amorim&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Joao-Matheus-Amorim&theme=github" />
+    <img width="100%" alt="GitHub profile activity" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Joao-Matheus-Amorim&theme=github" />
   </picture>
 </p>
 
 <p align="center">
-  <img width="49%" alt="Repositories by language" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Joao-Matheus-Amorim&theme=github_dark&animation=load&exclude_repos=project-Git-Github,skills-introduction-to-github,crmpvstore" />
-  <img width="49%" alt="Most used languages in commits" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Joao-Matheus-Amorim&theme=github_dark&animation=load&exclude_repos=project-Git-Github,skills-introduction-to-github,crmpvstore" />
-</p>
-
-### Contribution snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Joao-Matheus-Amorim/Joao-Matheus-Amorim/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Joao-Matheus-Amorim/Joao-Matheus-Amorim/output/github-contribution-grid-snake.svg" />
-    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Joao-Matheus-Amorim/Joao-Matheus-Amorim/output/github-contribution-grid-snake.svg" />
-  </picture>
+  <img width="49%" alt="Repositories by language" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Joao-Matheus-Amorim&theme=github_dark&exclude_repos=project-Git-Github,skills-introduction-to-github,crmpvstore" />
+  <img width="49%" alt="Most used languages in commits" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Joao-Matheus-Amorim&theme=github_dark&exclude_repos=project-Git-Github,skills-introduction-to-github,crmpvstore" />
 </p>
 
 <div align="center">
 
-**Software should survive contact with real users, real permissions and real failure paths.**
+### Software should survive contact with real users, real permissions and real failure paths.
 
 </div>
